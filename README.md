@@ -87,7 +87,7 @@ No meu dia a dia, lidero e opero arquiteturas **SIEM** (`Splunk`, `ELK Stack`, `
 <img src="assets/h-projetos.svg" width="100%" alt="03. projetos()" />
 
 <p align="center">
-  <a href="https://github.com/heavyscan/anyrun-rea-sandbox"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/heavyscan/heavyscan/output/repo-1-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/heavyscan/heavyscan/output/repo-1.svg" /><img width="49%" alt="anyrun-rea-sandbox" src="https://raw.githubusercontent.com/heavyscan/heavyscan/output/repo-1-dark.svg" /></picture></a>
+  <a href="https://github.com/heavyscan/tartarus"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/heavyscan/heavyscan/output/repo-1-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/heavyscan/heavyscan/output/repo-1.svg" /><img width="49%" alt="tartarus" src="https://raw.githubusercontent.com/heavyscan/heavyscan/output/repo-1-dark.svg" /></picture></a>
   <a href="https://github.com/heavyscan/threatlocker-zt"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/heavyscan/heavyscan/output/repo-2-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/heavyscan/heavyscan/output/repo-2.svg" /><img width="49%" alt="threatlocker-zt" src="https://raw.githubusercontent.com/heavyscan/heavyscan/output/repo-2-dark.svg" /></picture></a>
 </p>
 <p align="center">
